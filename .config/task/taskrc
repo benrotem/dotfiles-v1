@@ -39,13 +39,13 @@ report.awaiting.labels=ID,Age,Project,Who,Description
 report.awaiting.filter=status:pending +awaiting
 report.awaiting.sort=entry+
 
-# Define time estimate and brainpower attributes.
+# Define time estimate and effort attributes.
 # You can filter reports by these limiting criteria, alongside context tags.
 uda.estimate.type=duration
 uda.estimate.label=🕰️
-uda.brainpower.type=string
-uda.brainpower.label=🧠
-uda.brainpower.values=H,M,L
+uda.effort.type=string
+uda.effort.label=🧠
+uda.effort.values=deep
 
 # Set 'ready' report as the default, for actionable tasks. Hide our custom lists.
 default.command=ready
@@ -54,7 +54,7 @@ report.ready.filter=+READY -in -someday -awaiting
 
 # Omit columns irrelevant to the 'ready' report, keeping most of the defaults,
 # plus our custom attributes.
-report.ready.columns=id,start.age,entry.age,project,recur.indicator,scheduled.countdown,due.countdown,until.remaining,tags,estimate,brainpower,description
+report.ready.columns=id,start.age,entry.age,project,recur.indicator,scheduled.countdown,due.countdown,until.remaining,tags,estimate,effort,description
 report.ready.labels=ID,Active,Age,Project,R,S,Due,Until,Tags,🕰️,🧠,Description
 
 # Sort by due date first, then project, then age.
