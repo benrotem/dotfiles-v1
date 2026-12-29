@@ -71,7 +71,7 @@ if [ "$distro" == 'Ubuntu' ]; then
 fi
 
 # Add my scripts directory to PATH
-export PATH="$PATH:$HOME/bin"
+export PATH="$PATH:$HOME/scripts"
 
 # Capture 'stuff' into the taskwarrior Inbox
 stuff() { task add +in -- "$@"; }
